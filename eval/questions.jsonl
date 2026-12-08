@@ -1,0 +1,20 @@
+{"q": "Posso desistir de uma compra feita pela internet?", "gold": "cdc#direito-de-arrependimento"}
+{"q": "Quanto tempo tenho para reclamar de um defeito em uma geladeira?", "gold": "cdc#prazos-para-reclamar-de-vicios"}
+{"q": "Fui cobrado a mais, recebo de volta em dobro?", "gold": "cdc#cobranca-de-dividas"}
+{"q": "Por quantos anos meu nome pode ficar negativado?", "gold": "cdc#cadastros-de-inadimplentes"}
+{"q": "Qual o limite de transferência Pix de madrugada?", "gold": "pix#limites-noturnos"}
+{"q": "Quantas chaves Pix uma empresa pode cadastrar?", "gold": "pix#chaves"}
+{"q": "Caí em um golpe no Pix, como recupero o dinheiro?", "gold": "pix#mecanismo-especial-de-devolucao-med"}
+{"q": "Dá para pagar assinatura recorrente pelo Pix?", "gold": "pix#pix-cobranca-e-pix-automatico"}
+{"q": "Qual a multa máxima que a ANPD pode aplicar?", "gold": "lgpd#anpd-e-sancoes"}
+{"q": "Dados de saúde e biometria têm proteção especial?", "gold": "lgpd#dados-sensiveis"}
+{"q": "Posso pedir para uma empresa apagar meus dados?", "gold": "lgpd#direitos-do-titular"}
+{"q": "O que é o DPO na LGPD?", "gold": "lgpd#encarregado"}
+{"q": "Proteção do crédito é base legal para tratar dados?", "gold": "lgpd#bases-legais"}
+{"q": "Quem absorve as primeiras perdas em um FIDC?", "gold": "fidc#cotas-senior-e-subordinada"}
+{"q": "Qual órgão regula os fundos de recebíveis?", "gold": "fidc#regulacao"}
+{"q": "Quem verifica o lastro dos recebíveis no fundo?", "gold": "fidc#papeis"}
+{"q": "Qual o principal risco de um FIDC?", "gold": "fidc#risco-de-credito"}
+{"q": "Até quanto o MEI pode faturar por ano?", "gold": "mei#quem-pode-ser-mei"}
+{"q": "Quando vence a guia mensal do MEI?", "gold": "mei#das"}
+{"q": "Qual o prazo da declaração anual do microempreendedor?", "gold": "mei#declaracao-anual"}
